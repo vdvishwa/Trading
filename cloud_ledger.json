@@ -6,7 +6,7 @@
   "logs": [
     "[2026-11-13 00:30:29 IST] Heartbeat check: NSE is currently closed. Standing by for 09:15 IST."
   ],
-  "last_heartbeat": "2026-12-10 15:59:03 IST",
+  "last_heartbeat": "2026-12-10 17:34:56 IST",
   "market_status": "CLOSED",
   "indices": {
     "NIFTY": {
@@ -753,7 +753,7 @@
           "v": 0
         }
       ],
-      "updated_at": "15:59:03 IST"
+      "updated_at": "17:34:56 IST"
     },
     "AAPL": {
       "symbol": "AAPL",
@@ -1365,7 +1365,7 @@
           "v": 0
         }
       ],
-      "updated_at": "15:59:03 IST"
+      "updated_at": "17:34:56 IST"
     },
     "AMZN": {
       "symbol": "AMZN",
@@ -1977,7 +1977,7 @@
           "v": 0
         }
       ],
-      "updated_at": "15:59:03 IST"
+      "updated_at": "17:34:56 IST"
     },
     "MSFT": {
       "symbol": "MSFT",
@@ -2589,7 +2589,7 @@
           "v": 0
         }
       ],
-      "updated_at": "15:59:03 IST"
+      "updated_at": "17:34:56 IST"
     },
     "AVGO": {
       "symbol": "AVGO",
@@ -3201,7 +3201,7 @@
           "v": 0
         }
       ],
-      "updated_at": "15:59:03 IST"
+      "updated_at": "17:34:56 IST"
     },
     "NFLX": {
       "symbol": "NFLX",
@@ -3813,7 +3813,7 @@
           "v": 0
         }
       ],
-      "updated_at": "15:59:03 IST"
+      "updated_at": "17:34:56 IST"
     },
     "NVDA": {
       "symbol": "NVDA",
@@ -4425,7 +4425,7 @@
           "v": 0
         }
       ],
-      "updated_at": "15:59:03 IST"
+      "updated_at": "17:34:56 IST"
     },
     "SOFI": {
       "symbol": "SOFI",
@@ -5037,7 +5037,7 @@
           "v": 0
         }
       ],
-      "updated_at": "15:59:03 IST"
+      "updated_at": "17:34:56 IST"
     },
     "TSLA": {
       "symbol": "TSLA",
@@ -5649,7 +5649,7 @@
           "v": 0
         }
       ],
-      "updated_at": "15:59:03 IST"
+      "updated_at": "17:34:56 IST"
     },
     "PLTR": {
       "symbol": "PLTR",
@@ -6261,7 +6261,7 @@
           "v": 0
         }
       ],
-      "updated_at": "15:59:03 IST"
+      "updated_at": "17:34:56 IST"
     },
     "AMD": {
       "symbol": "AMD",
@@ -6873,7 +6873,7 @@
           "v": 0
         }
       ],
-      "updated_at": "15:59:03 IST"
+      "updated_at": "17:34:56 IST"
     },
     "META": {
       "symbol": "META",
@@ -7485,7 +7485,7 @@
           "v": 0
         }
       ],
-      "updated_at": "15:59:03 IST"
+      "updated_at": "17:34:56 IST"
     }
   },
   "nse_eq_master_count": 2429,
@@ -8137,7 +8137,7 @@
           "v": 0
         }
       ],
-      "updated_at": "15:59:03 IST"
+      "updated_at": "17:34:56 IST"
     },
     "TRIDENT": {
       "symbol": "TRIDENT",
@@ -8762,7 +8762,7 @@
           "v": 0
         }
       ],
-      "updated_at": "15:59:03 IST"
+      "updated_at": "17:34:56 IST"
     },
     "SWIGGY": {
       "symbol": "SWIGGY",
@@ -9387,7 +9387,7 @@
           "v": 0
         }
       ],
-      "updated_at": "15:59:03 IST"
+      "updated_at": "17:34:56 IST"
     },
     "VIKRAMSOLR": {
       "symbol": "VIKRAMSOLR",
@@ -9424,6 +9424,18 @@
       "tier": "LARGE CAP",
       "bars": [],
       "updated_at": "15:59:03 IST"
+    },
+    "HIMATSEIDE": {
+      "symbol": "HIMATSEIDE",
+      "ltp": 70.52,
+      "prev_close": 61.06,
+      "chg_pct": 15.49,
+      "day_high": 71.6,
+      "day_low": 61.63,
+      "volume": 42816175,
+      "tier": "PENNY (<\u20b9100)",
+      "bars": [],
+      "updated_at": "17:34:56 IST"
     },
     "SUZLON": {
       "symbol": "SUZLON",
@@ -10036,7 +10048,7 @@
           "v": 0
         }
       ],
-      "updated_at": "15:59:03 IST"
+      "updated_at": "17:34:56 IST"
     },
     "GLASSWALL": {
       "symbol": "GLASSWALL",
@@ -10061,30 +10073,6 @@
       "tier": "MID CAP",
       "bars": [],
       "updated_at": "15:59:03 IST"
-    },
-    "JPPOWER": {
-      "symbol": "JPPOWER",
-      "ltp": 12.8,
-      "prev_close": 12.79,
-      "chg_pct": 0.08,
-      "day_high": 12.98,
-      "day_low": 12.73,
-      "volume": 28339980,
-      "tier": "PENNY (<\u20b9100)",
-      "bars": [],
-      "updated_at": "10:04:57 IST"
-    },
-    "IVALUE": {
-      "symbol": "IVALUE",
-      "ltp": 316.0,
-      "prev_close": 312.1,
-      "chg_pct": 1.25,
-      "day_high": 323.35,
-      "day_low": 285.61,
-      "volume": 27645048,
-      "tier": "MID CAP",
-      "bars": [],
-      "updated_at": "10:04:57 IST"
     },
     "CANBK": {
       "symbol": "CANBK",
@@ -10697,7 +10685,7 @@
           "v": 0
         }
       ],
-      "updated_at": "15:59:03 IST"
+      "updated_at": "17:34:56 IST"
     },
     "CUPID": {
       "symbol": "CUPID",
@@ -10711,17 +10699,29 @@
       "bars": [],
       "updated_at": "16:41:06 IST"
     },
-    "HFCL": {
-      "symbol": "HFCL",
-      "ltp": 190.02,
-      "prev_close": 181.34,
-      "chg_pct": 4.79,
-      "day_high": 190.4,
-      "day_low": 176.15,
-      "volume": 25972756,
-      "tier": "MID CAP",
+    "JPPOWER": {
+      "symbol": "JPPOWER",
+      "ltp": 12.83,
+      "prev_close": 12.79,
+      "chg_pct": 0.31,
+      "day_high": 12.92,
+      "day_low": 12.76,
+      "volume": 26862060,
+      "tier": "PENNY (<\u20b9100)",
       "bars": [],
-      "updated_at": "10:04:57 IST"
+      "updated_at": "17:34:56 IST"
+    },
+    "IRB": {
+      "symbol": "IRB",
+      "ltp": 16.48,
+      "prev_close": 16.48,
+      "chg_pct": 0.0,
+      "day_high": 16.73,
+      "day_low": 16.38,
+      "volume": 25055540,
+      "tier": "PENNY (<\u20b9100)",
+      "bars": [],
+      "updated_at": "17:34:56 IST"
     },
     "UCOBANK": {
       "symbol": "UCOBANK",
@@ -11334,7 +11334,7 @@
           "v": 0
         }
       ],
-      "updated_at": "15:59:03 IST"
+      "updated_at": "17:34:56 IST"
     },
     "PNB": {
       "symbol": "PNB",
@@ -11947,7 +11947,7 @@
           "v": 0
         }
       ],
-      "updated_at": "15:59:03 IST"
+      "updated_at": "17:34:56 IST"
     },
     "TATASTEEL": {
       "symbol": "TATASTEEL",
@@ -11973,17 +11973,17 @@
       "bars": [],
       "updated_at": "16:41:06 IST"
     },
-    "IRB": {
-      "symbol": "IRB",
-      "ltp": 16.55,
-      "prev_close": 16.48,
-      "chg_pct": 0.42,
-      "day_high": 16.94,
-      "day_low": 16.41,
-      "volume": 21320005,
+    "IOB": {
+      "symbol": "IOB",
+      "ltp": 31.87,
+      "prev_close": 30.65,
+      "chg_pct": 3.98,
+      "day_high": 32.45,
+      "day_low": 30.55,
+      "volume": 22040265,
       "tier": "PENNY (<\u20b9100)",
       "bars": [],
-      "updated_at": "10:04:57 IST"
+      "updated_at": "17:34:56 IST"
     },
     "MAHABANK": {
       "symbol": "MAHABANK",
@@ -12596,7 +12596,7 @@
           "v": 0
         }
       ],
-      "updated_at": "15:59:03 IST"
+      "updated_at": "17:34:56 IST"
     },
     "HDFCBANK": {
       "symbol": "HDFCBANK",
@@ -13209,7 +13209,7 @@
           "v": 0
         }
       ],
-      "updated_at": "15:59:03 IST"
+      "updated_at": "17:34:56 IST"
     },
     "SAKSOFT": {
       "symbol": "SAKSOFT",
@@ -13846,7 +13846,7 @@
           "v": 0
         }
       ],
-      "updated_at": "15:59:03 IST"
+      "updated_at": "17:34:56 IST"
     },
     "FILATFASH": {
       "symbol": "FILATFASH",
@@ -14531,7 +14531,7 @@
           "v": 0
         }
       ],
-      "updated_at": "15:59:03 IST"
+      "updated_at": "17:34:56 IST"
     },
     "SYNCOMF": {
       "symbol": "SYNCOMF",
@@ -14557,6 +14557,18 @@
       "bars": [],
       "updated_at": "14:55:36 IST"
     },
+    "HFCL": {
+      "symbol": "HFCL",
+      "ltp": 185.8,
+      "prev_close": 181.34,
+      "chg_pct": 2.46,
+      "day_high": 190.4,
+      "day_low": 182.9,
+      "volume": 16367749,
+      "tier": "MID CAP",
+      "bars": [],
+      "updated_at": "17:34:56 IST"
+    },
     "MERCURYEV": {
       "symbol": "MERCURYEV",
       "ltp": 34.09,
@@ -14581,6 +14593,18 @@
       "bars": [],
       "updated_at": "14:55:36 IST"
     },
+    "IBULLSLTD": {
+      "symbol": "IBULLSLTD",
+      "ltp": 28.26,
+      "prev_close": 28.0,
+      "chg_pct": 0.93,
+      "day_high": 29.35,
+      "day_low": 27.36,
+      "volume": 15338694,
+      "tier": "PENNY (<\u20b9100)",
+      "bars": [],
+      "updated_at": "17:34:56 IST"
+    },
     "SHALPAINTS": {
       "symbol": "SHALPAINTS",
       "ltp": 133.52,
@@ -14592,18 +14616,6 @@
       "tier": "MID CAP",
       "bars": [],
       "updated_at": "14:08:38 IST"
-    },
-    "INOXWIND": {
-      "symbol": "INOXWIND",
-      "ltp": 51.53,
-      "prev_close": 51.31,
-      "chg_pct": 0.43,
-      "day_high": 52.6,
-      "day_low": 51.05,
-      "volume": 14117882,
-      "tier": "PENNY (<\u20b9100)",
-      "bars": [],
-      "updated_at": "10:04:57 IST"
     },
     "KOTAKBANK": {
       "symbol": "KOTAKBANK",
@@ -14617,6 +14629,18 @@
       "bars": [],
       "updated_at": "09:21:35 IST"
     },
+    "INOXWIND": {
+      "symbol": "INOXWIND",
+      "ltp": 50.66,
+      "prev_close": 51.31,
+      "chg_pct": -1.27,
+      "day_high": 52.49,
+      "day_low": 50.65,
+      "volume": 13526314,
+      "tier": "PENNY (<\u20b9100)",
+      "bars": [],
+      "updated_at": "17:34:56 IST"
+    },
     "MEESHO": {
       "symbol": "MEESHO",
       "ltp": 274.75,
@@ -14628,6 +14652,30 @@
       "tier": "MID CAP",
       "bars": [],
       "updated_at": "16:57:49 IST"
+    },
+    "JSWENERGY": {
+      "symbol": "JSWENERGY",
+      "ltp": 478.3,
+      "prev_close": 485.35,
+      "chg_pct": -1.45,
+      "day_high": 489.65,
+      "day_low": 478.0,
+      "volume": 12989838,
+      "tier": "MID CAP",
+      "bars": [],
+      "updated_at": "17:34:56 IST"
+    },
+    "HCC": {
+      "symbol": "HCC",
+      "ltp": 15.2,
+      "prev_close": 15.54,
+      "chg_pct": -2.19,
+      "day_high": 15.67,
+      "day_low": 15.16,
+      "volume": 12976469,
+      "tier": "PENNY (<\u20b9100)",
+      "bars": [],
+      "updated_at": "17:34:56 IST"
     },
     "MOTHERSON": {
       "symbol": "MOTHERSON",
@@ -15288,7 +15336,19 @@
           "v": 0
         }
       ],
-      "updated_at": "15:59:03 IST"
+      "updated_at": "17:34:56 IST"
+    },
+    "ITCHOTELS": {
+      "symbol": "ITCHOTELS",
+      "ltp": 202.65,
+      "prev_close": 199.63,
+      "chg_pct": 1.51,
+      "day_high": 207.3,
+      "day_low": 201.1,
+      "volume": 11751397,
+      "tier": "MID CAP",
+      "bars": [],
+      "updated_at": "17:34:56 IST"
     },
     "APOLLO": {
       "symbol": "APOLLO",
@@ -15925,7 +15985,7 @@
           "v": 0
         }
       ],
-      "updated_at": "15:59:03 IST"
+      "updated_at": "17:34:56 IST"
     },
     "SBC": {
       "symbol": "SBC",
@@ -15998,18 +16058,6 @@
       "tier": "PENNY (<\u20b9100)",
       "bars": [],
       "updated_at": "11:19:44 IST"
-    },
-    "HCC": {
-      "symbol": "HCC",
-      "ltp": 15.41,
-      "prev_close": 15.54,
-      "chg_pct": -0.84,
-      "day_high": 15.78,
-      "day_low": 15.38,
-      "volume": 10640337,
-      "tier": "PENNY (<\u20b9100)",
-      "bars": [],
-      "updated_at": "10:04:57 IST"
     },
     "SBIN": {
       "symbol": "SBIN",
@@ -16622,7 +16670,7 @@
           "v": 0
         }
       ],
-      "updated_at": "15:59:03 IST"
+      "updated_at": "17:34:56 IST"
     },
     "SOUTHBANK": {
       "symbol": "SOUTHBANK",
@@ -17259,7 +17307,7 @@
           "v": 0
         }
       ],
-      "updated_at": "15:59:03 IST"
+      "updated_at": "17:34:56 IST"
     },
     "RBLBANK": {
       "symbol": "RBLBANK",
@@ -17284,18 +17332,6 @@
       "tier": "MID CAP",
       "bars": [],
       "updated_at": "11:46:38 IST"
-    },
-    "JAINREC": {
-      "symbol": "JAINREC",
-      "ltp": 283.3,
-      "prev_close": 284.4,
-      "chg_pct": -0.39,
-      "day_high": 293.9,
-      "day_low": 273.75,
-      "volume": 10190074,
-      "tier": "MID CAP",
-      "bars": [],
-      "updated_at": "10:04:57 IST"
     },
     "ICICIBANK": {
       "symbol": "ICICIBANK",
@@ -17908,7 +17944,7 @@
           "v": 0
         }
       ],
-      "updated_at": "15:59:03 IST"
+      "updated_at": "17:34:56 IST"
     },
     "TFCILTD": {
       "symbol": "TFCILTD",
@@ -17958,18 +17994,6 @@
       "bars": [],
       "updated_at": "11:19:44 IST"
     },
-    "ITC": {
-      "symbol": "ITC",
-      "ltp": 301.65,
-      "prev_close": 300.5,
-      "chg_pct": 0.38,
-      "day_high": 303.2,
-      "day_low": 299.45,
-      "volume": 9397550,
-      "tier": "MID CAP",
-      "bars": [],
-      "updated_at": "10:04:57 IST"
-    },
     "GATECH": {
       "symbol": "GATECH",
       "ltp": 0.51,
@@ -17981,6 +18005,18 @@
       "tier": "PENNY (<\u20b9100)",
       "bars": [],
       "updated_at": "15:59:03 IST"
+    },
+    "JYOTISTRUC": {
+      "symbol": "JYOTISTRUC",
+      "ltp": 10.87,
+      "prev_close": 11.37,
+      "chg_pct": -4.4,
+      "day_high": 11.49,
+      "day_low": 10.85,
+      "volume": 9362728,
+      "tier": "PENNY (<\u20b9100)",
+      "bars": [],
+      "updated_at": "17:34:56 IST"
     },
     "KPITTECH": {
       "symbol": "KPITTECH",
@@ -18005,18 +18041,6 @@
       "tier": "LARGE CAP",
       "bars": [],
       "updated_at": "09:21:35 IST"
-    },
-    "JIOFIN": {
-      "symbol": "JIOFIN",
-      "ltp": 214.5,
-      "prev_close": 215.7,
-      "chg_pct": -0.56,
-      "day_high": 216.66,
-      "day_low": 214.15,
-      "volume": 8692942,
-      "tier": "MID CAP",
-      "bars": [],
-      "updated_at": "10:04:57 IST"
     },
     "FCL": {
       "symbol": "FCL",
@@ -18102,30 +18126,6 @@
       "bars": [],
       "updated_at": "16:41:06 IST"
     },
-    "IOB": {
-      "symbol": "IOB",
-      "ltp": 30.65,
-      "prev_close": 30.65,
-      "chg_pct": 0.0,
-      "day_high": 30.93,
-      "day_low": 30.18,
-      "volume": 8266203,
-      "tier": "PENNY (<\u20b9100)",
-      "bars": [],
-      "updated_at": "10:04:57 IST"
-    },
-    "IBULLSLTD": {
-      "symbol": "IBULLSLTD",
-      "ltp": 27.63,
-      "prev_close": 28.0,
-      "chg_pct": -1.32,
-      "day_high": 28.51,
-      "day_low": 27.6,
-      "volume": 8224302,
-      "tier": "PENNY (<\u20b9100)",
-      "bars": [],
-      "updated_at": "10:04:57 IST"
-    },
     "WEBELSOLAR": {
       "symbol": "WEBELSOLAR",
       "ltp": 75.98,
@@ -18137,18 +18137,6 @@
       "tier": "PENNY (<\u20b9100)",
       "bars": [],
       "updated_at": "11:19:44 IST"
-    },
-    "IFCI": {
-      "symbol": "IFCI",
-      "ltp": 55.04,
-      "prev_close": 55.21,
-      "chg_pct": -0.31,
-      "day_high": 55.76,
-      "day_low": 54.9,
-      "volume": 8188435,
-      "tier": "PENNY (<\u20b9100)",
-      "bars": [],
-      "updated_at": "10:04:57 IST"
     },
     "SEPC": {
       "symbol": "SEPC",
@@ -18209,6 +18197,18 @@
       "tier": "PENNY (<\u20b9100)",
       "bars": [],
       "updated_at": "14:51:38 IST"
+    },
+    "IVALUE": {
+      "symbol": "IVALUE",
+      "ltp": 291.57,
+      "prev_close": 312.1,
+      "chg_pct": -6.58,
+      "day_high": 323.35,
+      "day_low": 287.35,
+      "volume": 7904714,
+      "tier": "MID CAP",
+      "bars": [],
+      "updated_at": "17:34:56 IST"
     },
     "ACI": {
       "symbol": "ACI",
@@ -18845,7 +18845,7 @@
           "v": 0
         }
       ],
-      "updated_at": "15:59:03 IST"
+      "updated_at": "17:34:56 IST"
     },
     "RENUKA": {
       "symbol": "RENUKA",
@@ -18854,7 +18854,7 @@
       "chg_pct": 1.08,
       "day_high": 19.86,
       "day_low": 19.31,
-      "volume": 7550304,
+      "volume": 7580122,
       "tier": "PENNY (<\u20b9100)",
       "bars": [
         {
@@ -19453,12 +19453,36 @@
           "t": 1796896500,
           "o": 19.8,
           "h": 19.81,
-          "l": 19.76,
-          "c": 19.76,
-          "v": 220364
+          "l": 19.73,
+          "c": 19.73,
+          "v": 250182
         }
       ],
-      "updated_at": "15:59:03 IST"
+      "updated_at": "17:34:56 IST"
+    },
+    "JSWINFRA": {
+      "symbol": "JSWINFRA",
+      "ltp": 329.1,
+      "prev_close": 348.6,
+      "chg_pct": -5.59,
+      "day_high": 353.0,
+      "day_low": 325.35,
+      "volume": 7572892,
+      "tier": "MID CAP",
+      "bars": [],
+      "updated_at": "17:34:56 IST"
+    },
+    "IOC": {
+      "symbol": "IOC",
+      "ltp": 145.87,
+      "prev_close": 148.76,
+      "chg_pct": -1.94,
+      "day_high": 149.0,
+      "day_low": 145.24,
+      "volume": 7449682,
+      "tier": "MID CAP",
+      "bars": [],
+      "updated_at": "17:34:56 IST"
     },
     "BHARTIARTL": {
       "symbol": "BHARTIARTL",
@@ -20071,7 +20095,7 @@
           "v": 0
         }
       ],
-      "updated_at": "15:59:03 IST"
+      "updated_at": "17:34:56 IST"
     },
     "STLNETWORK": {
       "symbol": "STLNETWORK",
@@ -20109,6 +20133,18 @@
       "bars": [],
       "updated_at": "09:21:35 IST"
     },
+    "ITC": {
+      "symbol": "ITC",
+      "ltp": 301.1,
+      "prev_close": 300.5,
+      "chg_pct": 0.2,
+      "day_high": 303.25,
+      "day_low": 300.45,
+      "volume": 7076226,
+      "tier": "MID CAP",
+      "bars": [],
+      "updated_at": "17:34:56 IST"
+    },
     "NDL": {
       "symbol": "NDL",
       "ltp": 2.4,
@@ -20132,18 +20168,6 @@
       "tier": "PENNY (<\u20b9100)",
       "bars": [],
       "updated_at": "12:51:54 IST"
-    },
-    "IOC": {
-      "symbol": "IOC",
-      "ltp": 147.86,
-      "prev_close": 148.76,
-      "chg_pct": -0.61,
-      "day_high": 149.5,
-      "day_low": 147.13,
-      "volume": 7010111,
-      "tier": "MID CAP",
-      "bars": [],
-      "updated_at": "10:04:57 IST"
     },
     "VMM": {
       "symbol": "VMM",
@@ -20181,18 +20205,6 @@
       "bars": [],
       "updated_at": "11:46:38 IST"
     },
-    "ITCHOTELS": {
-      "symbol": "ITCHOTELS",
-      "ltp": 204.9,
-      "prev_close": 199.63,
-      "chg_pct": 2.64,
-      "day_high": 205.99,
-      "day_low": 199.36,
-      "volume": 6775095,
-      "tier": "MID CAP",
-      "bars": [],
-      "updated_at": "10:04:57 IST"
-    },
     "VEDL": {
       "symbol": "VEDL",
       "ltp": 243.01,
@@ -20216,6 +20228,18 @@
       "tier": "MID CAP",
       "bars": [],
       "updated_at": "11:46:38 IST"
+    },
+    "JIOFIN": {
+      "symbol": "JIOFIN",
+      "ltp": 212.65,
+      "prev_close": 215.7,
+      "chg_pct": -1.41,
+      "day_high": 215.74,
+      "day_low": 212.65,
+      "volume": 6652171,
+      "tier": "MID CAP",
+      "bars": [],
+      "updated_at": "17:34:56 IST"
     },
     "PAISALO": {
       "symbol": "PAISALO",
@@ -20840,7 +20864,19 @@
           "v": 0
         }
       ],
-      "updated_at": "15:59:03 IST"
+      "updated_at": "17:34:56 IST"
+    },
+    "IDBI": {
+      "symbol": "IDBI",
+      "ltp": 76.0,
+      "prev_close": 75.79,
+      "chg_pct": 0.28,
+      "day_high": 77.63,
+      "day_low": 75.53,
+      "volume": 6526547,
+      "tier": "PENNY (<\u20b9100)",
+      "bars": [],
+      "updated_at": "17:34:56 IST"
     },
     "TECHM": {
       "symbol": "TECHM",
@@ -20877,18 +20913,6 @@
       "tier": "PENNY (<\u20b9100)",
       "bars": [],
       "updated_at": "11:46:38 IST"
-    },
-    "HCLTECH": {
-      "symbol": "HCLTECH",
-      "ltp": 1568.7,
-      "prev_close": 1604.6,
-      "chg_pct": -2.24,
-      "day_high": 1603.0,
-      "day_low": 1558.4,
-      "volume": 6440826,
-      "tier": "LARGE CAP",
-      "bars": [],
-      "updated_at": "10:04:57 IST"
     },
     "VAML": {
       "symbol": "VAML",
@@ -20937,6 +20961,18 @@
       "tier": "MID CAP",
       "bars": [],
       "updated_at": "09:21:35 IST"
+    },
+    "IFCI": {
+      "symbol": "IFCI",
+      "ltp": 55.25,
+      "prev_close": 55.21,
+      "chg_pct": 0.07,
+      "day_high": 55.69,
+      "day_low": 54.9,
+      "volume": 6318768,
+      "tier": "PENNY (<\u20b9100)",
+      "bars": [],
+      "updated_at": "17:34:56 IST"
     },
     "CGCL": {
       "symbol": "CGCL",
@@ -21058,17 +21094,17 @@
       "bars": [],
       "updated_at": "12:51:54 IST"
     },
-    "HUBTOWN": {
-      "symbol": "HUBTOWN",
-      "ltp": 241.49,
-      "prev_close": 232.88,
-      "chg_pct": 3.7,
-      "day_high": 244.38,
-      "day_low": 231.5,
-      "volume": 5660648,
+    "IEX": {
+      "symbol": "IEX",
+      "ltp": 112.68,
+      "prev_close": 110.69,
+      "chg_pct": 1.8,
+      "day_high": 114.0,
+      "day_low": 111.15,
+      "volume": 5640616,
       "tier": "MID CAP",
       "bars": [],
-      "updated_at": "10:04:57 IST"
+      "updated_at": "17:34:56 IST"
     },
     "APCOTEXIND": {
       "symbol": "APCOTEXIND",
@@ -21165,18 +21201,6 @@
       "tier": "MID CAP",
       "bars": [],
       "updated_at": "15:59:03 IST"
-    },
-    "HINDALCO": {
-      "symbol": "HINDALCO",
-      "ltp": 920.7,
-      "prev_close": 928.25,
-      "chg_pct": -0.81,
-      "day_high": 938.6,
-      "day_low": 918.7,
-      "volume": 5207152,
-      "tier": "LARGE CAP",
-      "bars": [],
-      "updated_at": "10:04:57 IST"
     },
     "VBL": {
       "symbol": "VBL",
@@ -21801,7 +21825,7 @@
           "v": 0
         }
       ],
-      "updated_at": "15:59:03 IST"
+      "updated_at": "17:34:56 IST"
     },
     "NATIONALUM": {
       "symbol": "NATIONALUM",
@@ -22474,7 +22498,19 @@
           "v": 0
         }
       ],
-      "updated_at": "15:59:03 IST"
+      "updated_at": "17:34:56 IST"
+    },
+    "HUBTOWN": {
+      "symbol": "HUBTOWN",
+      "ltp": 238.11,
+      "prev_close": 232.88,
+      "chg_pct": 2.25,
+      "day_high": 244.38,
+      "day_low": 236.42,
+      "volume": 4722667,
+      "tier": "MID CAP",
+      "bars": [],
+      "updated_at": "17:34:56 IST"
     },
     "ENGINERSIN": {
       "symbol": "ENGINERSIN",
@@ -22584,18 +22620,6 @@
       "bars": [],
       "updated_at": "15:59:03 IST"
     },
-    "JYOTISTRUC": {
-      "symbol": "JYOTISTRUC",
-      "ltp": 11.62,
-      "prev_close": 11.5,
-      "chg_pct": 1.04,
-      "day_high": 11.85,
-      "day_low": 11.45,
-      "volume": 4283075,
-      "tier": "PENNY (<\u20b9100)",
-      "bars": [],
-      "updated_at": "09:21:35 IST"
-    },
     "LALITHAA": {
       "symbol": "LALITHAA",
       "ltp": 322.0,
@@ -22607,18 +22631,6 @@
       "tier": "MID CAP",
       "bars": [],
       "updated_at": "09:21:35 IST"
-    },
-    "HORIZONIND": {
-      "symbol": "HORIZONIND",
-      "ltp": 47.53,
-      "prev_close": 46.85,
-      "chg_pct": 1.45,
-      "day_high": 47.82,
-      "day_low": 46.69,
-      "volume": 4196901,
-      "tier": "PENNY (<\u20b9100)",
-      "bars": [],
-      "updated_at": "10:04:57 IST"
     },
     "BAJAJHFL": {
       "symbol": "BAJAJHFL",
@@ -22655,18 +22667,6 @@
       "tier": "LARGE CAP",
       "bars": [],
       "updated_at": "11:19:44 IST"
-    },
-    "JWL": {
-      "symbol": "JWL",
-      "ltp": 212.25,
-      "prev_close": 208.63,
-      "chg_pct": 1.74,
-      "day_high": 213.29,
-      "day_low": 201.95,
-      "volume": 4122678,
-      "tier": "MID CAP",
-      "bars": [],
-      "updated_at": "09:21:35 IST"
     },
     "NBCC": {
       "symbol": "NBCC",
@@ -23279,7 +23279,7 @@
           "v": 0
         }
       ],
-      "updated_at": "15:59:03 IST"
+      "updated_at": "17:34:56 IST"
     },
     "LTF": {
       "symbol": "LTF",
@@ -23293,17 +23293,17 @@
       "bars": [],
       "updated_at": "16:57:49 IST"
     },
-    "HMAAGRO": {
-      "symbol": "HMAAGRO",
-      "ltp": 40.36,
-      "prev_close": 40.44,
-      "chg_pct": -0.2,
-      "day_high": 41.45,
-      "day_low": 39.9,
-      "volume": 4051026,
-      "tier": "PENNY (<\u20b9100)",
+    "HEROMOTORS": {
+      "symbol": "HEROMOTORS",
+      "ltp": 111.56,
+      "prev_close": 109.09,
+      "chg_pct": 2.26,
+      "day_high": 113.3,
+      "day_low": 108.81,
+      "volume": 4027821,
+      "tier": "MID CAP",
       "bars": [],
-      "updated_at": "10:04:57 IST"
+      "updated_at": "17:34:56 IST"
     },
     "DBREALTY": {
       "symbol": "DBREALTY",
@@ -23317,6 +23317,18 @@
       "bars": [],
       "updated_at": "16:41:06 IST"
     },
+    "HPL": {
+      "symbol": "HPL",
+      "ltp": 288.4,
+      "prev_close": 240.34,
+      "chg_pct": 20.0,
+      "day_high": 288.4,
+      "day_low": 239.0,
+      "volume": 3876584,
+      "tier": "MID CAP",
+      "bars": [],
+      "updated_at": "17:34:56 IST"
+    },
     "SHRIRAMFIN": {
       "symbol": "SHRIRAMFIN",
       "ltp": 896.45,
@@ -23329,29 +23341,17 @@
       "bars": [],
       "updated_at": "14:08:38 IST"
     },
-    "JSWINFRA": {
-      "symbol": "JSWINFRA",
-      "ltp": 338.4,
-      "prev_close": 348.6,
-      "chg_pct": -2.93,
-      "day_high": 353.0,
-      "day_low": 335.15,
-      "volume": 3792665,
+    "HINDCOPPER": {
+      "symbol": "HINDCOPPER",
+      "ltp": 399.1,
+      "prev_close": 402.6,
+      "chg_pct": -0.87,
+      "day_high": 403.0,
+      "day_low": 397.5,
+      "volume": 3828823,
       "tier": "MID CAP",
       "bars": [],
-      "updated_at": "10:04:57 IST"
-    },
-    "HPL": {
-      "symbol": "HPL",
-      "ltp": 288.4,
-      "prev_close": 240.34,
-      "chg_pct": 20.0,
-      "day_high": 288.4,
-      "day_low": 239.0,
-      "volume": 3779868,
-      "tier": "MID CAP",
-      "bars": [],
-      "updated_at": "10:04:57 IST"
+      "updated_at": "17:34:56 IST"
     },
     "EDELWEISS": {
       "symbol": "EDELWEISS",
@@ -23376,6 +23376,18 @@
       "tier": "PENNY (<\u20b9100)",
       "bars": [],
       "updated_at": "11:19:44 IST"
+    },
+    "J&KBANK": {
+      "symbol": "J&KBANK",
+      "ltp": 143.52,
+      "prev_close": 142.58,
+      "chg_pct": 0.66,
+      "day_high": 147.16,
+      "day_low": 140.4,
+      "volume": 3709237,
+      "tier": "MID CAP",
+      "bars": [],
+      "updated_at": "17:34:56 IST"
     },
     "SWARA": {
       "symbol": "SWARA",
@@ -23461,17 +23473,17 @@
       "bars": [],
       "updated_at": "16:41:06 IST"
     },
-    "IEX": {
-      "symbol": "IEX",
-      "ltp": 112.47,
-      "prev_close": 110.69,
-      "chg_pct": 1.61,
-      "day_high": 113.19,
-      "day_low": 109.0,
-      "volume": 3430239,
-      "tier": "MID CAP",
+    "IIFL": {
+      "symbol": "IIFL",
+      "ltp": 533.65,
+      "prev_close": 536.25,
+      "chg_pct": -0.48,
+      "day_high": 544.5,
+      "day_low": 525.75,
+      "volume": 3457124,
+      "tier": "LARGE CAP",
       "bars": [],
-      "updated_at": "10:04:57 IST"
+      "updated_at": "17:34:56 IST"
     },
     "LEMONTREE": {
       "symbol": "LEMONTREE",
@@ -23581,6 +23593,18 @@
       "bars": [],
       "updated_at": "11:46:38 IST"
     },
+    "HINDALCO": {
+      "symbol": "HINDALCO",
+      "ltp": 910.4,
+      "prev_close": 928.25,
+      "chg_pct": -1.92,
+      "day_high": 927.55,
+      "day_low": 910.4,
+      "volume": 3269834,
+      "tier": "LARGE CAP",
+      "bars": [],
+      "updated_at": "17:34:56 IST"
+    },
     "CDSL": {
       "symbol": "CDSL",
       "ltp": 1433.0,
@@ -23605,17 +23629,17 @@
       "bars": [],
       "updated_at": "12:51:54 IST"
     },
-    "HDFCLIFE": {
-      "symbol": "HDFCLIFE",
-      "ltp": 583.75,
-      "prev_close": 576.95,
-      "chg_pct": 1.18,
-      "day_high": 586.65,
-      "day_low": 575.9,
-      "volume": 3188021,
+    "JPL": {
+      "symbol": "JPL",
+      "ltp": 1392.4,
+      "prev_close": 1395.0,
+      "chg_pct": -0.19,
+      "day_high": 1401.0,
+      "day_low": 1391.4,
+      "volume": 3194480,
       "tier": "LARGE CAP",
       "bars": [],
-      "updated_at": "10:04:57 IST"
+      "updated_at": "17:34:56 IST"
     },
     "PFOCUS": {
       "symbol": "PFOCUS",
@@ -23629,18 +23653,6 @@
       "bars": [],
       "updated_at": "11:46:38 IST"
     },
-    "JISLJALEQS": {
-      "symbol": "JISLJALEQS",
-      "ltp": 25.3,
-      "prev_close": 25.31,
-      "chg_pct": -0.04,
-      "day_high": 25.91,
-      "day_low": 25.14,
-      "volume": 3168610,
-      "tier": "PENNY (<\u20b9100)",
-      "bars": [],
-      "updated_at": "10:04:57 IST"
-    },
     "ORCHASP": {
       "symbol": "ORCHASP",
       "ltp": 1.6,
@@ -23652,18 +23664,6 @@
       "tier": "PENNY (<\u20b9100)",
       "bars": [],
       "updated_at": "11:46:38 IST"
-    },
-    "INFOBEAN": {
-      "symbol": "INFOBEAN",
-      "ltp": 153.91,
-      "prev_close": 164.06,
-      "chg_pct": -6.19,
-      "day_high": 169.0,
-      "day_low": 152.42,
-      "volume": 3128709,
-      "tier": "MID CAP",
-      "bars": [],
-      "updated_at": "10:04:57 IST"
     },
     "LUMINO": {
       "symbol": "LUMINO",
@@ -23700,6 +23700,18 @@
       "tier": "PENNY (<\u20b9100)",
       "bars": [],
       "updated_at": "14:08:38 IST"
+    },
+    "HCLTECH": {
+      "symbol": "HCLTECH",
+      "ltp": 1556.5,
+      "prev_close": 1604.6,
+      "chg_pct": -3.0,
+      "day_high": 1590.0,
+      "day_low": 1556.5,
+      "volume": 3045703,
+      "tier": "LARGE CAP",
+      "bars": [],
+      "updated_at": "17:34:56 IST"
     },
     "PAYTM": {
       "symbol": "PAYTM",
@@ -24336,7 +24348,7 @@
           "v": 0
         }
       ],
-      "updated_at": "15:59:03 IST"
+      "updated_at": "17:34:56 IST"
     },
     "FISCHER": {
       "symbol": "FISCHER",
@@ -24374,18 +24386,6 @@
       "bars": [],
       "updated_at": "11:46:38 IST"
     },
-    "JPL": {
-      "symbol": "JPL",
-      "ltp": 1398.0,
-      "prev_close": 1395.0,
-      "chg_pct": 0.22,
-      "day_high": 1401.0,
-      "day_low": 1392.0,
-      "volume": 2907975,
-      "tier": "LARGE CAP",
-      "bars": [],
-      "updated_at": "10:04:57 IST"
-    },
     "MARSONS": {
       "symbol": "MARSONS",
       "ltp": 174.64,
@@ -24409,6 +24409,18 @@
       "tier": "PENNY (<\u20b9100)",
       "bars": [],
       "updated_at": "14:55:36 IST"
+    },
+    "HMAAGRO": {
+      "symbol": "HMAAGRO",
+      "ltp": 39.49,
+      "prev_close": 40.44,
+      "chg_pct": -2.35,
+      "day_high": 40.8,
+      "day_low": 39.25,
+      "volume": 2884652,
+      "tier": "PENNY (<\u20b9100)",
+      "bars": [],
+      "updated_at": "17:34:56 IST"
     },
     "CUB": {
       "symbol": "CUB",
@@ -24482,42 +24494,6 @@
       "bars": [],
       "updated_at": "14:51:38 IST"
     },
-    "HINDZINC": {
-      "symbol": "HINDZINC",
-      "ltp": 545.0,
-      "prev_close": 556.0,
-      "chg_pct": -1.98,
-      "day_high": 555.0,
-      "day_low": 542.15,
-      "volume": 2768897,
-      "tier": "LARGE CAP",
-      "bars": [],
-      "updated_at": "10:04:57 IST"
-    },
-    "HSCL": {
-      "symbol": "HSCL",
-      "ltp": 609.35,
-      "prev_close": 610.5,
-      "chg_pct": -0.19,
-      "day_high": 619.1,
-      "day_low": 603.05,
-      "volume": 2764360,
-      "tier": "LARGE CAP",
-      "bars": [],
-      "updated_at": "10:04:57 IST"
-    },
-    "JAYKAY": {
-      "symbol": "JAYKAY",
-      "ltp": 213.42,
-      "prev_close": 207.58,
-      "chg_pct": 2.81,
-      "day_high": 217.9,
-      "day_low": 193.87,
-      "volume": 2747213,
-      "tier": "MID CAP",
-      "bars": [],
-      "updated_at": "10:04:57 IST"
-    },
     "ZAGGLE": {
       "symbol": "ZAGGLE",
       "ltp": 164.07,
@@ -24529,18 +24505,6 @@
       "tier": "MID CAP",
       "bars": [],
       "updated_at": "11:19:44 IST"
-    },
-    "JUBLFOOD": {
-      "symbol": "JUBLFOOD",
-      "ltp": 414.15,
-      "prev_close": 410.8,
-      "chg_pct": 0.82,
-      "day_high": 416.55,
-      "day_low": 397.6,
-      "volume": 2733048,
-      "tier": "MID CAP",
-      "bars": [],
-      "updated_at": "09:21:35 IST"
     },
     "SAMMAANCAP": {
       "symbol": "SAMMAANCAP",
@@ -25201,19 +25165,7 @@
           "v": 0
         }
       ],
-      "updated_at": "15:59:03 IST"
-    },
-    "IREDA": {
-      "symbol": "IREDA",
-      "ltp": 120.9,
-      "prev_close": 121.33,
-      "chg_pct": -0.35,
-      "day_high": 122.98,
-      "day_low": 120.33,
-      "volume": 2655590,
-      "tier": "MID CAP",
-      "bars": [],
-      "updated_at": "10:04:57 IST"
+      "updated_at": "17:34:56 IST"
     },
     "SGLRES": {
       "symbol": "SGLRES",
@@ -25227,17 +25179,17 @@
       "bars": [],
       "updated_at": "14:51:38 IST"
     },
-    "INDUSINDBK": {
-      "symbol": "INDUSINDBK",
-      "ltp": 972.2,
-      "prev_close": 978.0,
-      "chg_pct": -0.59,
-      "day_high": 977.35,
-      "day_low": 960.3,
-      "volume": 2586009,
+    "HBLENGINE": {
+      "symbol": "HBLENGINE",
+      "ltp": 748.2,
+      "prev_close": 736.15,
+      "chg_pct": 1.64,
+      "day_high": 774.0,
+      "day_low": 743.85,
+      "volume": 2607899,
       "tier": "LARGE CAP",
       "bars": [],
-      "updated_at": "10:04:57 IST"
+      "updated_at": "17:34:56 IST"
     },
     "LLOYDSENGG": {
       "symbol": "LLOYDSENGG",
@@ -25251,17 +25203,17 @@
       "bars": [],
       "updated_at": "16:57:49 IST"
     },
-    "JAYNECOIND": {
-      "symbol": "JAYNECOIND",
-      "ltp": 97.12,
-      "prev_close": 97.48,
-      "chg_pct": -0.37,
-      "day_high": 99.53,
-      "day_low": 96.6,
-      "volume": 2560526,
-      "tier": "PENNY (<\u20b9100)",
+    "HINDZINC": {
+      "symbol": "HINDZINC",
+      "ltp": 541.0,
+      "prev_close": 556.0,
+      "chg_pct": -2.7,
+      "day_high": 549.55,
+      "day_low": 540.85,
+      "volume": 2573865,
+      "tier": "LARGE CAP",
       "bars": [],
-      "updated_at": "10:04:57 IST"
+      "updated_at": "17:34:56 IST"
     },
     "NIACL": {
       "symbol": "NIACL",
@@ -25275,17 +25227,17 @@
       "bars": [],
       "updated_at": "16:57:49 IST"
     },
-    "IRCON": {
-      "symbol": "IRCON",
-      "ltp": 108.83,
-      "prev_close": 107.8,
-      "chg_pct": 0.96,
-      "day_high": 111.55,
-      "day_low": 107.0,
-      "volume": 2539988,
-      "tier": "MID CAP",
+    "HDFCLIFE": {
+      "symbol": "HDFCLIFE",
+      "ltp": 580.75,
+      "prev_close": 576.95,
+      "chg_pct": 0.66,
+      "day_high": 586.65,
+      "day_low": 574.2,
+      "volume": 2508515,
+      "tier": "LARGE CAP",
       "bars": [],
-      "updated_at": "10:04:57 IST"
+      "updated_at": "17:34:56 IST"
     },
     "ASIANTILES": {
       "symbol": "ASIANTILES",
@@ -25299,17 +25251,41 @@
       "bars": [],
       "updated_at": "12:51:54 IST"
     },
-    "INDHOTEL": {
-      "symbol": "INDHOTEL",
-      "ltp": 916.45,
-      "prev_close": 920.9,
-      "chg_pct": -0.48,
-      "day_high": 928.0,
-      "day_low": 913.5,
-      "volume": 2442438,
+    "IREDA": {
+      "symbol": "IREDA",
+      "ltp": 120.48,
+      "prev_close": 121.33,
+      "chg_pct": -0.7,
+      "day_high": 122.98,
+      "day_low": 120.19,
+      "volume": 2503556,
+      "tier": "MID CAP",
+      "bars": [],
+      "updated_at": "17:34:56 IST"
+    },
+    "HINDUNILVR": {
+      "symbol": "HINDUNILVR",
+      "ltp": 2220.0,
+      "prev_close": 2233.6,
+      "chg_pct": -0.61,
+      "day_high": 2243.5,
+      "day_low": 2207.1,
+      "volume": 2487889,
       "tier": "LARGE CAP",
       "bars": [],
-      "updated_at": "10:04:57 IST"
+      "updated_at": "17:34:56 IST"
+    },
+    "IRCON": {
+      "symbol": "IRCON",
+      "ltp": 108.02,
+      "prev_close": 107.8,
+      "chg_pct": 0.2,
+      "day_high": 111.55,
+      "day_low": 107.67,
+      "volume": 2450555,
+      "tier": "MID CAP",
+      "bars": [],
+      "updated_at": "17:34:56 IST"
     },
     "MILKYMIST": {
       "symbol": "MILKYMIST",
@@ -25371,18 +25347,6 @@
       "bars": [],
       "updated_at": "16:57:49 IST"
     },
-    "INDUSTOWER": {
-      "symbol": "INDUSTOWER",
-      "ltp": 377.2,
-      "prev_close": 376.3,
-      "chg_pct": 0.24,
-      "day_high": 379.2,
-      "day_low": 375.0,
-      "volume": 2331538,
-      "tier": "MID CAP",
-      "bars": [],
-      "updated_at": "10:04:57 IST"
-    },
     "MARINE": {
       "symbol": "MARINE",
       "ltp": 468.25,
@@ -25394,18 +25358,6 @@
       "tier": "MID CAP",
       "bars": [],
       "updated_at": "16:57:49 IST"
-    },
-    "INDSWFTLAB": {
-      "symbol": "INDSWFTLAB",
-      "ltp": 346.95,
-      "prev_close": 350.6,
-      "chg_pct": -1.04,
-      "day_high": 359.8,
-      "day_low": 340.8,
-      "volume": 2317760,
-      "tier": "MID CAP",
-      "bars": [],
-      "updated_at": "10:04:57 IST"
     },
     "V2RETAIL": {
       "symbol": "V2RETAIL",
@@ -25430,18 +25382,6 @@
       "tier": "PENNY (<\u20b9100)",
       "bars": [],
       "updated_at": "15:59:03 IST"
-    },
-    "HIMATSEIDE": {
-      "symbol": "HIMATSEIDE",
-      "ltp": 61.96,
-      "prev_close": 61.06,
-      "chg_pct": 1.47,
-      "day_high": 63.86,
-      "day_low": 60.48,
-      "volume": 2275560,
-      "tier": "PENNY (<\u20b9100)",
-      "bars": [],
-      "updated_at": "10:04:57 IST"
     },
     "ACEVECTOR": {
       "symbol": "ACEVECTOR",
@@ -25479,18 +25419,6 @@
       "bars": [],
       "updated_at": "11:19:44 IST"
     },
-    "IDBI": {
-      "symbol": "IDBI",
-      "ltp": 75.66,
-      "prev_close": 75.79,
-      "chg_pct": -0.17,
-      "day_high": 76.59,
-      "day_low": 75.53,
-      "volume": 2219284,
-      "tier": "PENNY (<\u20b9100)",
-      "bars": [],
-      "updated_at": "10:04:57 IST"
-    },
     "TENNIND": {
       "symbol": "TENNIND",
       "ltp": 494.55,
@@ -25503,6 +25431,30 @@
       "bars": [],
       "updated_at": "14:08:38 IST"
     },
+    "INDHOTEL": {
+      "symbol": "INDHOTEL",
+      "ltp": 903.85,
+      "prev_close": 920.9,
+      "chg_pct": -1.85,
+      "day_high": 926.75,
+      "day_low": 903.65,
+      "volume": 2205551,
+      "tier": "LARGE CAP",
+      "bars": [],
+      "updated_at": "17:34:56 IST"
+    },
+    "HORIZONIND": {
+      "symbol": "HORIZONIND",
+      "ltp": 47.59,
+      "prev_close": 46.85,
+      "chg_pct": 1.58,
+      "day_high": 48.47,
+      "day_low": 46.77,
+      "volume": 2167959,
+      "tier": "PENNY (<\u20b9100)",
+      "bars": [],
+      "updated_at": "17:34:56 IST"
+    },
     "FIRSTCRY": {
       "symbol": "FIRSTCRY",
       "ltp": 161.59,
@@ -25514,6 +25466,54 @@
       "tier": "MID CAP",
       "bars": [],
       "updated_at": "15:59:03 IST"
+    },
+    "INDUSTOWER": {
+      "symbol": "INDUSTOWER",
+      "ltp": 374.0,
+      "prev_close": 376.3,
+      "chg_pct": -0.61,
+      "day_high": 377.6,
+      "day_low": 374.0,
+      "volume": 2106958,
+      "tier": "MID CAP",
+      "bars": [],
+      "updated_at": "17:34:56 IST"
+    },
+    "HINDOILEXP": {
+      "symbol": "HINDOILEXP",
+      "ltp": 240.35,
+      "prev_close": 223.68,
+      "chg_pct": 7.45,
+      "day_high": 242.64,
+      "day_low": 225.0,
+      "volume": 2074171,
+      "tier": "MID CAP",
+      "bars": [],
+      "updated_at": "17:34:56 IST"
+    },
+    "HEGAM": {
+      "symbol": "HEGAM",
+      "ltp": 368.5,
+      "prev_close": 369.45,
+      "chg_pct": -0.26,
+      "day_high": 378.85,
+      "day_low": 365.3,
+      "volume": 1940602,
+      "tier": "MID CAP",
+      "bars": [],
+      "updated_at": "17:34:56 IST"
+    },
+    "JAYNECOIND": {
+      "symbol": "JAYNECOIND",
+      "ltp": 97.11,
+      "prev_close": 97.48,
+      "chg_pct": -0.38,
+      "day_high": 98.42,
+      "day_low": 96.6,
+      "volume": 1889370,
+      "tier": "PENNY (<\u20b9100)",
+      "bars": [],
+      "updated_at": "17:34:56 IST"
     }
   },
   "calibrated_params": {
